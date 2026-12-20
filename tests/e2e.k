@@ -11,5 +11,9 @@ fn main() {
     let bad = graph_layout::place_nodes(adj[..], 2, xs[..], 0);
     assert(!bad.ok && bad.rc == 1);
     assert(graph_layout::layout_diagnostic(bad.rc) == "invalid node count or non-positive layout box");
+    // edge coverage
+    var xs_eq: i64[2] = [5, 5];
+    let r_eq = graph_layout::place_nodes(adj[..], 2, xs_eq[..], 10);
+    assert(r_eq.ok && xs_eq[0] == 5 && xs_eq[1] == 5);
     print("E2E OK");
 }
