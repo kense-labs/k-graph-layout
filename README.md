@@ -1,6 +1,6 @@
 # k-graph-layout
 
-K0780 · 力导向布局 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0780 · 力导向布局 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 整数力导向图布局迭代器，对相连节点施加弹簧引力并对非连节点施加斥力，将新坐标严格裁剪在 [0, box] 盒内。
 
@@ -11,7 +11,7 @@ K0780 · 力导向布局 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import graph_layout;`：
 
 ```sh
-k add kense-labs/k-graph-layout --version "^0.1.0"
+k add kense-labs/k-graph-layout --version "^0.1.1"
 k lock
 k audit
 ```
