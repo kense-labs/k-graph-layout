@@ -1,7 +1,7 @@
 namespace graph_layout;
 
 import std;
-import .internal.core;
+import .internal.graph_layout_core;
 
 struct LayoutReport {
     ok:        bool = false,
@@ -26,12 +26,12 @@ fn place_nodes(adj: const bool[:], n: i64, x: i64[:], box_size: i64) -> LayoutRe
             if u == v { continue; }
             let dx = x[v] - x[u];
             if adj[u * 4 + v] || adj[v * 4 + u] {
-                fx += core::sign_i64(dx);
+                fx += graph_layout_core::sign_i64(dx);
             } else {
-                fx -= core::sign_i64(dx);
+                fx -= graph_layout_core::sign_i64(dx);
             }
         }
-        let nx = core::clamp(x[u] + fx, 0, box_size);
+        let nx = graph_layout_core::clamp(x[u] + fx, 0, box_size);
         next_x[u] = nx;
     }
     var mx: i64 = 0;

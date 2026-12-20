@@ -2,7 +2,7 @@
   "scope": "整数力导向图布局迭代器，对相连节点施加弹簧引力并对非连节点施加斥力，将新坐标严格裁剪在 [0, box] 盒内。",
   "domain": "画布大小 0..10、节点初始坐标与有无连边共 32 组力导向步进。",
   "mutant": [
-    "        let nx = core::clamp(x[u] + fx, 0, box_size);",
+    "        let nx = graph_layout_core::clamp(x[u] + fx, 0, box_size);",
     "        let nx = x[u] + fx;"
   ]
 }

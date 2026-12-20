@@ -1,4 +1,4 @@
-namespace core;
+namespace graph_layout_core;
 
 import std;
 
