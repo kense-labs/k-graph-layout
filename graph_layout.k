@@ -10,12 +10,12 @@ struct LayoutReport {
     max_coord: i64  = 0,
 }
 
-fn layout_diagnostic(rc: i64) -> const u8[:] {
+inline fn layout_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid node count or non-positive layout box";
 }
 
-fn place_nodes(adj: const bool[:], n: i64, x: i64[:], box_size: i64) -> LayoutReport {
+inline fn place_nodes(adj: const bool[:], n: i64, x: i64[:], box_size: i64) -> LayoutReport {
     if n <= 0 || n > 4 || box_size <= 0 || adj.len < 16 || x.len < n {
         return LayoutReport { ok: false, rc: 1, placed: 0, max_coord: 0 };
     }
